@@ -43,7 +43,7 @@ Building data-driven web applications, ML pipelines, and relational database bac
 </p>
 
 <!-- Active Days Streak Card (already worked in your earlier screenshot) -->
-<img src="https://streak-stats.demolab.com?user=Abdussamad-27&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+<img src="https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/Abdussamad-27&query=$.public_repos&label=Public%20Repositories&logo=github&style=for-the-badge&color=2f80ed" alt="Public Repositories" />
 
 </div>
 
