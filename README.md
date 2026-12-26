@@ -5,7 +5,7 @@
 Building data-driven web applications, ML pipelines, and relational database backends.
 
 [![GitHub](https://img.shields.io/badge/GitHub-Abdussamad--27-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Abdussamad-27)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com//abdussamad-soudagar-4b7588363/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdussamad-soudagar-4b7588363/)
 [![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abdussamad27ab@gmail.com)
 
 ---
