@@ -31,6 +31,7 @@ Building data-driven web applications, ML pipelines, and relational database bac
 | [Diabeties-Prediction](https://github.com/Abdussamad-27/Diabeties-Prediction) | Django, HTML/CSS | Diabetes prediction web interface with dashboard views. |
 
 ---
+---
 
 ## 📊 GitHub Stats & Streak
 
@@ -38,20 +39,12 @@ Building data-driven web applications, ML pipelines, and relational database bac
 
 <!-- Live Repository Count & Followers Badges (Shields.io — loads reliably) -->
 <p>
-  <img src="https://img.shields.io/github/repos/Abdussamad-27?style=for-the-badge&logo=github&color=2f80ed&label=Public%20Repositories" alt="Public Repositories" />
+  <!-- <img src="https://img.shields.io/github/repos/Abdussamad-27?style=for-the-badge&logo=github&color=2f80ed&label=Public%20Repositories" alt="Public Repositories" /> -->
+  <img src="https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/Abdussamad-27&query=$.public_repos&label=Public%20Repositories&logo=github&style=for-the-badge&color=2f80ed" alt="Public Repositories" />
   <img src="https://img.shields.io/github/followers/Abdussamad-27?style=for-the-badge&logo=github&color=1a1b27&label=Followers" alt="Followers" />
 </p>
 
 <!-- Active Days Streak Card (already worked in your earlier screenshot) -->
-<img src="https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/Abdussamad-27&query=$.public_repos&label=Public%20Repositories&logo=github&style=for-the-badge&color=2f80ed" alt="Public Repositories" />
+<img src="https://streak-stats.demolab.com?user=Abdussamad-27&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
 </div>
-
----
-
-## Activity & Contribution Graph
-
-GitHub's native contribution calendar and pinned repositories on the profile page already display live commit history without relying on third-party SVG servers that frequently time out or block hotlinks.
-
-- **Profile:** [github.com/Abdussamad-27](https://github.com/Abdussamad-27)
-- **Open to:** Software engineering, Python/Django backend, data analysis, and AI/ML internships or entry-level roles.
